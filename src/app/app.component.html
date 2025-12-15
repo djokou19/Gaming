@@ -1,0 +1,43 @@
+<!-- <div id="search-bar-container">
+	<app-search-bar [(search)] = "search"
+     (submit)="IncreaseOutput()" 
+    />
+</div>
+Clicked Count: {{count}}<br>    
+Search Text: {{chaine}}<br><br>
+    (searchChange)="chaine = $event"-->
+    <!-- <button (click)="toggleMonster()">Toggle Card</button>
+    <br /><br />
+    @if (filtreMonstre().length == 0) {
+
+        <div class="centered">No monsters found!</div>
+    }
+    @else {
+
+        <div id="card-list">
+            @for(monstre of filtreMonstre(); track monstre.name){
+                
+                <div>Index: {{$index}}</div>
+                <app-playing-cards [monster]="monstre"/><br>
+            }
+            @empty {
+
+                <div class="centered">No monsters found!</div>
+            }
+            
+        </div>
+        <div class="centered">Nombre de monstres trouves: {{filtreMonstre().length}}</div>
+        <button (click)="addGenericMonster()">Ajouter monstre</button>
+        <button (click)="deleteMonster()">Supprimer monstre</button> -->
+    <!-- @if(service.user())
+    { -->
+    <div [hidden]="hide()">
+        <mat-toolbar>
+            <button mat-icon-button (click)="navigateHome()"><mat-icon>home</mat-icon></button>
+            <p>Welcome {{service.user()?.firstName}} {{service.user()?.lastName}}</p>
+            <button mat-flat-button color="warn" (click)="logout()">Logout</button>
+        </mat-toolbar>   
+    </div> 
+    
+    <router-outlet></router-outlet> 
+    

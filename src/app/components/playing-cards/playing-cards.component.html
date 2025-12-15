@@ -1,0 +1,33 @@
+<div id="card">
+	<div id="inside" [style]="backgroundColor">
+		<header>
+			<div class="left">
+				<div id="name">{{monster().name}}</div>
+			</div>
+			<div class="right">
+				<div id="hp">{{monster().hp}}</div>
+				<img class="energy icon" [src]="monsterTypeIcon" />
+			</div>
+		</header>
+		<figure id="art">
+			<img [src]="monster().image"/>
+			<figcaption>{{monster().figureCaption}}</figcaption>
+		</figure>
+		<div id="capacities">
+			<div class="capacity">
+				<div class="main">
+					<div class="cost">
+						<img class="icon energy" src="Img/img3.jpg" />
+						<img class="icon energy" src="Img/img3.jpg" />
+					</div>
+					<div class="name">{{monster().attackName}}</div>
+					<div class="damage">{{monster().attackStrength}}</div>
+				</div>
+				<div class="description">
+					{{monster().attackDescription}}<!-- This is a long description of a monster attack.
+					Probably something to do with electricity... -->
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
